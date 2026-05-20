@@ -67,3 +67,141 @@ body{
   border-radius:30px;
   font-weight:700;
 }
+
+
+/* hero */
+
+.hero{
+  background:linear-gradient(to right,#013223,#006747,#013223);
+  color:white;
+
+  text-align:center;
+
+  padding:30px 20px;
+}
+
+.hero-logo{
+  width:70px;
+  margin-bottom:10px;
+}
+
+.hero h1{
+  font-size:42px;
+  margin-bottom:10px;
+}
+
+.hero p{
+  font-size:14px;
+}
+
+/* main section */
+
+.main-container{
+  width:95%;
+  margin:20px auto;
+
+  display:grid;
+  grid-template-columns:3fr 1fr;
+  gap:20px;
+}
+
+
+/* card */
+
+.cards-section{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+.card{
+  background:white;
+  padding:22px;
+  border-radius:12px;
+
+  box-shadow:0 0 8px rgba(0,0,0,0.05);
+}
+
+.card-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.card-icon{
+  width:60px;
+  height:60px;
+
+  background:#ffecec;
+  border-radius:14px;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.card-icon img{
+  width:30px;
+}
+
+.heart-icon{
+  cursor:pointer;
+  font-size:18px;
+}
+
+.card h2{
+  margin-top:18px;
+  font-size:24px;
+}
+
+.card h4{
+  margin-top:5px;
+  color:gray;
+  font-weight:400;
+}
+
+.number{
+  margin-top:20px;
+  font-size:36px;
+  font-weight:700;
+}
+
+.badge{
+  display:inline-block;
+  margin-top:14px;
+
+  background:#f1f1f1;
+  padding:6px 12px;
+
+  border-radius:30px;
+
+  color:gray;
+  font-size:14px;
+}
+
+.card-buttons{
+  display:flex;
+  gap:10px;
+  margin-top:24px;
+}
+
+.copy-btn,
+.call-btn{
+  flex:1;
+  padding:12px;
+
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.copy-btn{
+  border:1px solid #d6d6d6;
+  background:white;
+}
+
+.call-btn{
+  background:#00a63e;
+  color:white;
+  border:none;
+}
